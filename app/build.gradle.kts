@@ -40,10 +40,12 @@ android {
         buildConfigField("String", "CATALOG_BASE_URL", "\"$catalogUrl/\"")
     }
 
+    val sharedDebugKeystore = file("debug.keystore").takeIf { it.isFile }
+
     signingConfigs {
-        create("debugShared") {
+        if (sharedDebugKeystore != null) create("debugShared") {
             // Chỉ đường dẫn tới file debug.keystore trong thư mục app
-            storeFile = file("debug.keystore")
+            storeFile = sharedDebugKeystore
             storePassword = "android"
             keyAlias = "androiddebugkey"
             keyPassword = "android"
@@ -59,7 +61,7 @@ android {
             )
         }
         getByName("debug") {
-            signingConfig = signingConfigs.getByName("debugShared")
+            signingConfigs.findByName("debugShared")?.let { signingConfig = it }
         }
     }
 
