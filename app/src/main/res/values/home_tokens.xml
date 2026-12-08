@@ -1,0 +1,10 @@
+<resources>
+    <color name="vinmark_green">#80B500</color>
+    <color name="vinmark_green_dark">#476900</color>
+    <color name="vinmark_tint">#F0F6E4</color>
+    <color name="vinmark_page">#F5F7F2</color>
+    <color name="vinmark_line">#E1E8DC</color>
+    <color name="vinmark_ink">#19291E</color>
+    <color name="vinmark_muted">#536357</color>
+    <color name="vinmark_error">#A62620</color>
+</resources>

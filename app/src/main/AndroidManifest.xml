@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/vinmark_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/vinmark_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Vinmark">
+        <activity android:name=".search.VinmarkSearchActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".product.VinmarkProductReviewsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".profile.VinmarkSupportActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".order.VinmarkOrderDetailActivity" android:exported="false" />
+        <activity android:name=".order.VinmarkPaymentActivity" android:exported="false" />
+        <activity
+            android:name=".address.VinmarkAddressesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Vinmark" />
+        <activity
+            android:name=".cart.VinmarkCartActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Vinmark" />
+        <activity
+            android:name=".address.EditShippingAddressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".address.AddShippingAddressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".address.ShippingAddressActivity"
+            android:exported="false" />
+        <activity
+            android:name=".order.OrderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".order.OrderSuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".checkout.CheckoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.AuthActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.ChatBotActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.ArchivalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.VirtualFittingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.FittingCartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.FittingSearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".order.OrderDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".order.ReturnRefundActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.FullScreenImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.FullScreenReviewImageActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.ProductReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.WriteReviewActivity"
+            android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity
+            android:name=".auth.AISetupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".profile.ShopChatActivity"
+            android:exported="false" />
+        <activity
+            android:name=".notification.NotificationScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".policy.PrivacyPolicyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".policy.TermsOfUseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".product.CategoryProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".search.MyReviewsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".search.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".search.SearchResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.OutfitAnalysisResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ai.VirtualFittingResultActivity"
+            android:exported="false" />
+        <activity
+            android:name=".main.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
+
+

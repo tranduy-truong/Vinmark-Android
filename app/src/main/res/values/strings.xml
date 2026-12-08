@@ -1,0 +1,233 @@
+<resources>
+    <string name="app_name">Vinmark</string>
+    <string name="terms_progress">1/3</string>
+    <string name="btn_skip">Skip</string>
+    <string name="terms_title">Điều khoản sử dụng</string>
+    <string name="terms_subtitle">Cập nhật lần cuối: 12/06/2026</string>
+    <string name="terms_section_1_title">1. GIỚI THIỆU</string>
+    <string name="terms_section_1_content">Chào mừng bạn đến với MUSE - ứng dụng thời trang và phong cách sống. Khi bạn truy cập, hệ thống cài đặt hoặc sử dụng ứng dụng MUSE (gọi chung là “Ứng dụng”), bạn đã đồng ý tuân thủ các Điều khoản sử dụng này. Nếu bạn không chấp nhận, vui lòng không sử dụng Ứng dụng.</string>
+    <string name="terms_section_2_title">2. ĐIỀU KIỆN SỬ DỤNG</string>
+    <string name="terms_section_2_content">Để sử dụng đầy đủ các tính năng của MUSE, bạn cần đăng ký một tài khoản cá nhân. Bạn cần cung cấp thông tin chính xác, trung thực và đầy đủ, bao gồm: Họ và tên, địa chỉ email hoặc số điện thoại, mật khẩu (nếu có).\nBạn hoàn toàn chịu trách nhiệm bảo mật thông tin đăng nhập (tên đăng nhập, mật khẩu). MUSE sẽ không chịu trách nhiệm về bất kỳ thiệt hại nào phát sinh từ việc bạn để lộ mật khẩu hoặc hành động trái phép từ tài khoản.</string>
+    <string name="terms_section_3_title">3. HÀNH VI BỊ CẤM</string>
+    <string name="terms_section_3_content">Khi sử dụng ứng dụng, bạn không được thực hiện bất kỳ hành vi nào sau đây:\n- Đăng tải, gửi lên, chia sẻ hoặc truyền tải nội dung có tính chất: Khiêu dâm, đồi trụy, bạo lực, khủng bố, kích động thù hận, phân biệt chủng tộc, giả làm người khác vi phạm quyền riêng tư của người khác.\n- Xâm phạm quyền sở hữu trí tuệ của MUSE hoặc bên thứ ba.\n- Sử dụng bất kỳ công cụ, phần mềm nào can thiệp bất hợp pháp vào hệ thống của MUSE.</string>
+    <string name="terms_section_4_title">4. QUYỀN SỞ HỮU TRÍ TUỆ</string>
+    <string name="terms_section_4_content">Toàn bộ nội dung trên Ứng dụng MUSE, bao gồm nhưng không giới hạn: Các thiết kế, văn bản, đồ họa, hình ảnh, video, âm thanh, mã nguồn và phần mềm đều thuộc quyền sở hữu của MUSE hoặc được cấp phép hợp pháp từ các đối tác.</string>
+    <string name="terms_section_5_title">5. TRỢ GIÚP VÀ KHÓA TÀI KHOẢN</string>
+    <string name="terms_section_5_content">MUSE có quyền tạm ngừng hoặc chấm dứt vĩnh viễn tài khoản của bạn ngay lập tức mà không cần thông báo trước nếu bạn vi phạm bất kỳ điều khoản nào trong quy định này.</string>
+    <string name="terms_section_6_title">6. SỬA ĐỔI ĐIỀU KHOẢN</string>
+    <string name="terms_section_6_content">MUSE có thể thay đổi, bổ sung hoặc hủy bỏ các quy định trong Điều khoản sử dụng này vào bất cứ lúc nào.</string>
+    <string name="terms_section_7_title">7. LIÊN HỆ</string>
+    <string name="terms_section_7_content">Nếu bạn có bất kỳ thắc mắc nào, vui lòng liên hệ:\nBộ phận kỹ thuật: support@muse-app.com\nQuản lý điều khoản: legal@muse-app.com</string>
+    <string name="terms_agree">Tôi đồng ý với Điều khoản sử dụng ứng dụng</string>
+    <string name="btn_next">Next</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_progress">2/3</string>
+    <string name="privacy_title">Chính sách bảo mật</string>
+    <string name="privacy_subtitle">Cam kết bảo vệ quyền riêng tư của bạn</string>
+    <string name="privacy_section_1_title">1. THÔNG TIN THU THẬP</string>
+    <string name="privacy_section_1_content">Chúng tôi thu thập các thông tin sau:\n- Thông tin định danh: Họ tên, email, số điện thoại.\n- Thông tin thiết bị: Loại thiết bị, hệ điều hành, địa chỉ IP.\n- Thông tin sử dụng: Cách bạn tương tác với các tính năng trong ứng dụng.</string>
+    <string name="privacy_section_2_title">2. MỤC ĐÍCH SỬ DỤNG</string>
+    <string name="privacy_section_2_content">Thông tin của bạn được sử dụng để:\n- Cung cấp và duy trì dịch vụ.\n- Cá nhân hóa trải nghiệm người dùng.\n- Gửi thông báo về các cập nhật hoặc ưu đãi mới nhất.</string>
+    <string name="privacy_section_3_title">3. CHIA SẺ DỮ LIỆU</string>
+    <string name="privacy_section_3_content">MUSE cam kết không bán dữ liệu của bạn cho bên thứ ba. Chúng tôi chỉ chia sẻ thông tin khi có sự đồng ý của bạn hoặc theo yêu cầu của pháp luật.</string>
+    <string name="privacy_section_4_title">4. THỜI GIAN LƯU TRỮ</string>
+    <string name="privacy_section_4_content">Dữ liệu của bạn sẽ được lưu trữ trong suốt thời gian bạn sử dụng ứng dụng hoặc cho đến khi bạn yêu cầu xóa tài khoản.</string>
+    <string name="privacy_section_5_title">5. BẢO MẬT DỮ LIỆU</string>
+    <string name="privacy_section_5_content">Chúng tôi áp dụng các biện pháp mã hóa tiên tiến để bảo vệ thông tin cá nhân của bạn khỏi các truy cập trái phép.</string>
+    <string name="privacy_section_6_title">6. LIÊN HỆ VỀ BẢO MẬT</string>
+    <string name="privacy_section_6_content">Mọi thắc mắc về quyền riêng tư, vui lòng liên hệ:\nEmail: privacy@muse-app.com</string>
+    <string name="btn_prev">Prev</string>
+
+    <!-- Notification Screen -->
+    <string name="notif_progress">3/3</string>
+    <string name="notif_title">Đừng bỏ lỡ những điều thú vị</string>
+    <string name="notif_subtitle">MUSE muốn gửi thông báo cho bạn trong những trường hợp sau:</string>
+    <string name="notif_item_1">✨ Xu hướng mới nhất: Thông báo khi có bộ sưu tập, BST thời trang mới từ các nhà thiết kế hàng đầu.</string>
+    <string name="notif_item_2">🎁 Ưu đãi đặc biệt: Các mã giảm giá, quà tặng dành riêng cho thành viên MUSE.</string>
+    <string name="notif_item_3">💬 Phản hồi cộng đồng: Thông báo khi có người bình luận, thích hoặc gửi tin nhắn cho bạn.</string>
+    <string name="notif_item_4">📅 Sự kiện thời trang: Nhắc nhở về các buổi trình diễn, talkshow, workshop sắp diễn ra.</string>
+    <string name="notif_footer">Bạn hoàn toàn có thể tắt thông báo bất kỳ lúc nào trong phần Cài đặt của ứng dụng hoặc trong Cài đặt hệ thống điện thoại.</string>
+    <string name="btn_enable_notif">BẬT THÔNG BÁO</string>
+    <string name="btn_later">ĐỂ SAU</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <!-- Login Screen -->
+    <string name="login_welcome">Welcome\nBack!</string>
+    <string name="hint_email_phone">Số điện thoại hoặc Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="btn_login">Đăng Nhập</string>
+    <string name="or_continue_with">- Hoặc tiếp tục với -</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="register">Đăng Ký</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Tạo tài khoản\nmới</string>
+    <string name="hint_confirm_password">Nhập lại mật khẩu</string>
+    <string name="register_password_requirement">Mật khẩu phải có ký tự in hoa và ký tự đặc biệt, dài tối thiểu 8 ký tự</string>
+    <string name="register_legal">Bằng cách nhấn Đăng ký, bạn đã đồng ý với các điều khoản của chúng tôi</string>
+    <string name="btn_register">Đăng ký</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    <string name="login_now">Đăng nhập</string>
+
+    <!-- Edit Profile Screen -->
+    <string name="edit_profile_title">SỬA THÔNG TIN</string>
+    <string name="section_detail_info">Thông tin chi tiết</string>
+    <string name="label_email">Email</string>
+    <string name="label_phone">Số điện thoại</string>
+    <string name="label_password">Mật khẩu</string>
+    <string name="change_password">Change Password</string>
+    <string name="section_address">Địa chỉ</string>
+    <string name="label_street">Đường</string>
+    <string name="label_ward">Phường</string>
+    <string name="label_city">Tỉnh/ Thành phố</string>
+    <string name="label_address_note">Ghi chú</string>
+    <string name="section_payment">Thanh toán</string>
+    <string name="label_account_number">Số tài khoản</string>
+    <string name="label_account_name">Tên chủ tài khoản</string>
+    <string name="label_bank">Ngân hàng</string>
+    <string name="btn_save">Lưu</string>
+
+
+    <!-- Cart Screen -->
+    <string name="cart_title">Giỏ hàng</string>
+    <string name="cart_empty_count">(0)</string>
+    <string name="btn_edit">Sửa</string>
+    <string name="cart_empty_title">“Hổng” có gì trong giỏ hết</string>
+    <string name="cart_empty_subtitle">Về trang cửa hàng để chọn mua sản phẩm bạn nhé!!</string>
+    <string name="btn_shop_now">Mua sắm ngay</string>
+    <string name="cart_recommendation_title">Có thể bạn cũng thích</string>
+    <string name="cart_voucher">Voucher</string>
+    <string name="cart_voucher_hint">Chọn hoặc nhập mã</string>
+    <string name="cart_reward_points">Dùng điểm thưởng</string>
+    <string name="cart_select_all">Tất cả</string>
+    <string name="btn_buy_now">Mua ngay</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_membership_golden">THÀNH VIÊN GOLDEN</string>
+    <string name="profile_orders_count">0</string>
+    <string name="profile_orders_label">ĐƠN HÀNG</string>
+    <string name="profile_points_count">0</string>
+    <string name="profile_points_label">ĐIỂM TÍCH LŨY</string>
+
+    <string name="profile_section_account">CÀI ĐẶT TÀI KHOẢN</string>
+    <string name="profile_personal_info">Thông tin cá nhân</string>
+    <string name="profile_setting">Cài đặt</string>
+    <string name="profile_notifications">Thông báo</string>
+    <string name="profile_membership">Membership</string>
+
+    <string name="profile_section_history">LỊCH SỬ MUA SẮM</string>
+    <string name="profile_my_orders">Đơn hàng của bạn</string>
+    <string name="profile_favorites">Sản phẩm yêu thích</string>
+
+    <string name="profile_section_services">DỊCH VỤ CỦA MUSE</string>
+    <string name="profile_ai_stylist">AI Stylist</string>
+    <string name="profile_ai_stylist_desc">Đề xuất style từ AI.</string>
+    <string name="profile_ar_room">Phòng AR</string>
+    <string name="profile_ar_room_desc">Phòng thử đồ ảo.</string>
+
+    <string name="btn_logout">ĐĂNG XUẤT</string>
+
+    <!-- Logout Dialog -->
+    <string name="logout_title">Đăng xuất</string>
+    <string name="logout_message">Bạn có chắc chắn muốn đăng xuất khỏi tài khoản hiện tại?</string>
+    <string name="btn_confirm">ĐỒNG Ý</string>
+    <string name="btn_cancel">HỦY</string>
+
+    <!-- Reset Password Flow -->
+    <string name="forgot_password_title">Quên\nmật khẩu?</string>
+    <string name="hint_email_phone_reset">Nhập số điện thoại hoặc email</string>
+    <string name="forgot_password_hint">* Chúng tôi sẽ gửi mã xác nhận thay đổi mật khẩu về email hoặc số điện thoại của bạn</string>
+    <string name="btn_confirm_reset">Xác nhận</string>
+
+    <string name="hint_otp">Nhập mã xác nhận</string>
+    <string name="otp_hint">* Vui lòng nhập mã xác nhận gồm 6 chữ số được gửi đến email hoặc số điện thoại của bạn</string>
+
+    <string name="hint_new_password">Nhập mật khẩu mới</string>
+    <string name="hint_confirm_new_password">Nhập lại mật khẩu mới</string>
+    <string name="password_length_hint">* Mật khẩu tối thiểu 8 kí tự</string>
+
+    <!-- Success Dialogs -->
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="change_password_success">Đổi mật khẩu thành công!</string>
+    <string name="btn_close">ĐÓNG</string>
+
+    <!-- AI Fragment -->
+    <string name="welcome_user">Xin chào, Ngọc ✨</string>
+    <string name="ai_stylist_subtitle">Khám phá phong cách riêng của bạn cùng MUSE AI</string>
+    <string name="label_profile_caps">PROFILE</string>
+    <string name="btn_edit_caps">EDIT</string>
+    <string name="label_favorite_style">Style yêu thích</string>
+    <string name="label_body_shape">Dáng người</string>
+    <string name="label_color_palette">Bảng màu</string>
+    <string name="label_style_vibe">Phong cách hướng tới</string>
+    <string name="label_ai_agent">AI AGENT</string>
+    <string name="title_ai_agent">Tư vấn phong cách</string>
+    <string name="label_archival">ARCHIVAL</string>
+    <string name="title_archival">Kho lưu trữ</string>
+    <string name="label_virtual_fitting">VIRTUAL FITTING</string>
+    <string name="title_virtual_fitting">Phòng thử đồ ảo</string>
+    <string name="label_outfit_space">OUTFIT SPACE</string>
+    <string name="title_outfit_space">Không gian trang phục</string>
+    <string name="label_seasonal_inspo">CẢM HỨNG THEO MÙA</string>
+    <string name="content_seasonal_inspo">Khám phá các bộ sưu tập mới nhất dành riêng cho mùa này</string>
+
+    <!-- AI Profile Options -->
+    <string-array name="styles_array">
+        <item>Elegant</item>
+        <item>Minimalist</item>
+        <item>Streetwear</item>
+        <item>Vintage</item>
+        <item>Korean</item>
+        <item>Japanese</item>
+        <item>Casual</item>
+        <item>Office</item>
+        <item>Luxury</item>
+        <item>Sport</item>
+        <item>Classic</item>
+    </string-array>
+
+    <string-array name="body_shapes_array">
+        <item>Đồng hồ cát (Hourglass)</item>
+        <item>Quả lê (Pear)</item>
+        <item>Quả táo (Apple)</item>
+        <item>Hình chữ nhật (Rectangle)</item>
+        <item>Tam giác ngược (Inverted Triangle)</item>
+    </string-array>
+
+    <string-array name="colors_array">
+        <item>White</item>
+        <item>Black</item>
+        <item>Pink</item>
+        <item>Beige</item>
+        <item>Brown</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Gray</item>
+    </string-array>
+
+    <string-array name="vibes_array">
+        <item>Daily</item>
+        <item>Work</item>
+        <item>Party</item>
+        <item>Travel</item>
+        <item>Dating</item>
+    </string-array>
+
+    <!-- AI Setup Popup -->
+    <string name="ai_setup_popup_title">YÊU CẦU SETUP</string>
+    <string name="ai_setup_popup_desc">Để sử dụng mượt mà tính năng AI, bạn vui lòng cho chúng mình xin 1 ít thông tin nhé</string>
+    <string name="btn_complete_ai_setup">ĐI ĐẾN SETUP AI</string>
+    <string name="btn_maybe_later">THUI ĐỂ LẦN SAU</string>
+
+    <string name="ai_setup_completed_title">HOÀN THÀNH SETUP</string>
+    <string name="ai_setup_completed_desc">Chúc mừng! Bạn đã hoàn thành thiết lập AI Profile. Giờ đây bạn có thể khám phá những tính năng tuyệt vời cùng MUSE AI.</string>
+    <string name="btn_ok">OK</string>
+
+    <string name="catalog_unit">Đơn vị bán</string>
+    <string name="catalog_price_unit"> / %1$s</string>
+    <string name="vinmark_registration_email">Email</string>
+</resources>
+

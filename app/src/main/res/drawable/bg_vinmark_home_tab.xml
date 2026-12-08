@@ -1,0 +1,14 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#20476900">
+    <item android:id="@android:id/mask"><color android:color="@android:color/white" /></item>
+    <item>
+        <selector>
+            <item android:state_selected="true">
+                <layer-list>
+                    <item android:gravity="bottom" android:height="3dp" android:left="9dp" android:right="9dp" android:bottom="4dp">
+                        <shape><solid android:color="@color/vinmark_green_dark" /><corners android:radius="2dp" /></shape>
+                    </item>
+                </layer-list>
+            </item>
+        </selector>
+    </item>
+</ripple>

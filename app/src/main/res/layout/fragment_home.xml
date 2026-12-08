@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nestedScrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/vinmark_page"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:id="@+id/header"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_header" android:orientation="vertical"
+            android:paddingHorizontal="@dimen/vinmark_home_gutter" android:paddingBottom="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="72dp" android:gravity="center_vertical" android:paddingVertical="4dp">
+                <ImageView android:layout_width="100dp" android:layout_height="44dp"
+                    android:src="@drawable/vinmark_logo" android:scaleType="fitCenter"
+                    android:contentDescription="@string/vinmark_home_brand" />
+                <LinearLayout android:id="@+id/deliveryLocation"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:minHeight="52dp" android:layout_marginStart="12dp" android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp" android:gravity="center_vertical" android:background="@drawable/bg_home_location"
+                    android:foreground="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_vinmark_pin" app:tint="@color/white"
+                        android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="@string/vinmark_home_delivery_label" android:textSize="10sp"
+                            android:textColor="@color/white" />
+                        <TextView android:id="@+id/deliveryText"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:textSize="13sp" android:textStyle="bold" android:textColor="@color/white"
+                            android:maxLines="1" android:ellipsize="end" android:text="@string/vinmark_home_address" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                        android:src="@drawable/ic_vinmark_chevron" app:tint="@color/white"
+                        android:importantForAccessibility="no" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="50dp" android:background="@drawable/bg_home_white" android:gravity="center_vertical">
+                <LinearLayout android:id="@+id/btnMenu"
+                    android:layout_width="62dp" android:layout_height="wrap_content" android:minHeight="50dp"
+                    android:orientation="vertical" android:gravity="center"
+                    android:background="?attr/selectableItemBackground" android:focusable="true"
+                    android:contentDescription="@string/vinmark_home_open_categories">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                        android:src="@drawable/ic_vinmark_menu" android:importantForAccessibility="no" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/vinmark_home_categories" android:textSize="10sp"
+                        android:textStyle="bold" android:textColor="@color/vinmark_green_dark"
+                        android:gravity="center" android:importantForAccessibility="no" />
+                </LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="26dp" android:background="@color/vinmark_line" />
+                <LinearLayout android:id="@+id/searchBar"
+                    android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                    android:minHeight="50dp" android:gravity="center_vertical" android:paddingHorizontal="10dp"
+                    android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                    android:contentDescription="@string/vinmark_home_search">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                        android:src="@drawable/ic_vinmark_search" app:tint="@color/vinmark_muted"
+                        android:importantForAccessibility="no" />
+                    <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp" android:ellipsize="end" android:maxLines="2"
+                        android:text="@string/vinmark_home_search" android:textColor="@color/vinmark_muted"
+                        android:textSize="13sp" android:importantForAccessibility="no" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@color/white" android:orientation="vertical" android:paddingBottom="8dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:paddingHorizontal="@dimen/vinmark_home_gutter">
+        <TextView android:id="@+id/txtCategoryTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:textSize="16sp" android:textStyle="bold" android:textColor="@color/vinmark_ink" android:text="@string/vinmark_home_categories" />
+        <TextView android:id="@+id/btnViewAllCategories" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:gravity="center" android:paddingStart="8dp"
+            android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+            android:textColor="@color/vinmark_green_dark" android:textSize="13sp" android:text="@string/vinmark_home_view_all" />
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvCategories"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp" android:nestedScrollingEnabled="false" />
+
+            <TextView android:id="@+id/categoryStatus"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:gravity="center" android:paddingHorizontal="16dp"
+                android:textColor="@color/vinmark_muted" android:textSize="14sp" />
+        </LinearLayout>
+
+        <FrameLayout android:id="@+id/bannerSection"
+            android:layout_width="match_parent" android:layout_height="@dimen/vinmark_home_banner"
+            android:layout_marginTop="10dp" android:layout_marginBottom="4dp"
+            android:background="@color/vinmark_tint" android:visibility="gone">
+            <androidx.viewpager2.widget.ViewPager2 android:id="@+id/vpBanners"
+                android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:id="@+id/bannerPosition"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="bottom|end" android:layout_margin="6dp"
+                android:paddingHorizontal="6dp" android:paddingVertical="2dp"
+                android:background="@drawable/bg_home_white" android:textColor="@color/vinmark_green_dark"
+                android:textSize="11sp" android:visibility="gone" />
+        </FrameLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingTop="4dp" android:paddingBottom="16dp">
+            <LinearLayout android:id="@+id/layoutTabs"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp" android:gravity="center_vertical">
+        <TextView android:id="@+id/tabHot" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:gravity="center" android:paddingHorizontal="9dp"
+            android:background="@drawable/bg_vinmark_home_tab" android:clickable="true" android:focusable="true"
+            android:textColor="@color/vinmark_home_tab_text" android:textSize="14sp" android:textStyle="bold" android:text="@string/vinmark_home_featured" />
+        <TextView android:id="@+id/tabNew" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:gravity="center" android:paddingHorizontal="9dp"
+            android:background="@drawable/bg_vinmark_home_tab" android:clickable="true" android:focusable="true"
+            android:textColor="@color/vinmark_home_tab_text" android:textSize="14sp" android:textStyle="bold" android:text="@string/vinmark_home_newest" />
+                <Space android:layout_width="0dp" android:layout_weight="1" android:layout_height="1dp" />
+        <TextView android:id="@+id/btnAllProducts" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:gravity="center" android:paddingStart="8dp"
+            android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+            android:textColor="@color/vinmark_green_dark" android:textSize="13sp" android:text="@string/vinmark_home_all_products" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/productLoading"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:layout_marginTop="12dp" android:layout_gravity="center"
+                android:indeterminateTint="@color/vinmark_green_dark" />
+            <TextView android:id="@+id/productStatus"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp"
+                android:gravity="center" android:textColor="@color/vinmark_muted" />
+            <Button android:id="@+id/btnRetry"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+                android:layout_gravity="center" android:text="@string/vinmark_home_retry"
+                android:visibility="gone" android:backgroundTint="@color/vinmark_green_dark" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvProducts"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:paddingHorizontal="12dp" android:nestedScrollingEnabled="false" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

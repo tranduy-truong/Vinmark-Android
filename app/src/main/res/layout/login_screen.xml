@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/vinmark_page" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="24dp" android:paddingVertical="28dp">
+        <ImageView android:layout_width="156dp" android:layout_height="52dp"
+            android:layout_gravity="center_horizontal" android:src="@drawable/vinmark_logo"
+            android:scaleType="fitCenter" android:padding="8dp" android:background="@drawable/bg_vinmark_primary" android:importantForAccessibility="no" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Đăng nhập Vinmark"
+            android:textColor="@color/vinmark_ink" android:textSize="26sp" android:textStyle="bold" />
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="Email" app:boxStrokeColor="@color/vinmark_green_dark" android:textColorHint="@color/vinmark_muted" app:hintTextColor="@color/vinmark_green_dark">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmail"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textEmailAddress" android:singleLine="true" android:textColor="@color/vinmark_ink" android:textColorHint="@color/vinmark_muted" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:hint="Mật khẩu" app:boxStrokeColor="@color/vinmark_green_dark" android:textColorHint="@color/vinmark_muted" app:hintTextColor="@color/vinmark_green_dark" app:endIconMode="password_toggle" app:endIconTint="@color/vinmark_muted">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="textPassword" android:singleLine="true" android:textColor="@color/vinmark_ink" android:textColorHint="@color/vinmark_muted" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <CheckBox android:id="@+id/rememberLogin" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:minHeight="48dp"
+            android:buttonTint="@color/vinmark_green_dark" android:textColor="@color/vinmark_ink" android:text="Duy trì đăng nhập" />
+        <TextView android:id="@+id/tvForgotPassword" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_gravity="end" android:minHeight="48dp"
+            android:gravity="center_vertical" android:text="Quên mật khẩu?" android:textColor="@color/vinmark_green_dark" />
+        <TextView android:id="@+id/loginError" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite" android:textColor="#A62620" android:visibility="gone" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnLogin"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="Đăng nhập" android:textAllCaps="false" android:textColor="#FFFFFF"
+            app:backgroundTint="@color/vinmark_green_dark" app:cornerRadius="14dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGoogleLogin"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="52dp"
+            android:text="Tiếp tục với Google"
+            android:textAllCaps="false"
+            android:textColor="@color/vinmark_ink"
+            android:visibility="gone"
+            app:backgroundTint="@android:color/white"
+            app:cornerRadius="14dp"
+            app:icon="@drawable/vinmark_google"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="24dp"
+            app:iconTint="@null"
+            app:strokeColor="#DADCE0" />
+        <TextView android:id="@+id/tvRegister" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:minHeight="48dp" android:gravity="center"
+            android:text="Chưa có tài khoản? Đăng ký" android:textColor="@color/vinmark_green_dark" />
+    </LinearLayout>
+</ScrollView>

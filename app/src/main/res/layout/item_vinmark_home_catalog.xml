@@ -1,0 +1,66 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="4dp" android:padding="8dp"
+    android:background="@drawable/bg_vinmark_home_card" android:foreground="?attr/selectableItemBackground"
+    android:focusable="true">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:orientation="vertical" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@color/white">
+        <ImageView android:id="@+id/catalogPhoto"
+            android:layout_width="0dp" android:layout_height="0dp" android:scaleType="fitCenter"
+            android:padding="4dp" android:importantForAccessibility="no"
+            app:layout_constraintDimensionRatio="H,5:4" app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+        <ImageButton android:id="@+id/catalogHeart"
+            android:layout_width="48dp" android:layout_height="48dp" android:padding="14dp"
+            android:background="@drawable/bg_home_white" android:foreground="?attr/selectableItemBackground"
+            android:contentDescription="Yêu thích" android:src="@drawable/ic_vinmark_heart"
+            android:scaleType="fitCenter" app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+        <TextView android:id="@+id/catalogDiscount"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingHorizontal="6dp" android:paddingVertical="3dp" android:visibility="gone"
+            android:background="@drawable/bg_discount_badge" android:textColor="@color/white"
+            android:textStyle="bold" android:textSize="12sp"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView android:id="@+id/catalogName"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:minLines="2" android:maxLines="2" android:ellipsize="end"
+        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/vinmark_ink" />
+    <TextView android:id="@+id/catalogOffer"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+        android:maxLines="2" android:ellipsize="end" android:textSize="12sp"
+        android:textColor="@color/vinmark_green_dark" />
+
+    <LinearLayout android:id="@+id/homePriceActions"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="3dp" android:gravity="bottom">
+        <LinearLayout android:id="@+id/homePriceGroup"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical" android:orientation="vertical">
+            <TextView android:id="@+id/catalogOldPrice"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone"
+                android:textSize="12sp" android:textColor="@color/vinmark_muted" />
+            <TextView android:id="@+id/catalogPrice"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textSize="16sp" android:textStyle="bold" android:textColor="@color/vinmark_green_dark" />
+            <TextView android:id="@+id/homeCatalogUnit"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textSize="12sp" android:textColor="@color/vinmark_muted" />
+        </LinearLayout>
+        <TextView android:id="@+id/catalogBuy"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minWidth="48dp" android:minHeight="48dp" android:gravity="center"
+            android:layout_marginStart="4dp" android:paddingHorizontal="8dp" android:paddingVertical="4dp"
+            android:background="@drawable/bg_vinmark_home_add" android:textColor="@color/vinmark_home_add_text"
+            android:textSize="13sp" android:textStyle="bold" android:focusable="true" />
+    </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

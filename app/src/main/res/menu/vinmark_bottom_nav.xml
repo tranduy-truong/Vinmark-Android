@@ -1,0 +1,8 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@id/navigation_home" android:icon="@drawable/ic_vinmark_home_outline" android:title="Trang chủ" />
+<item android:id="@+id/navigation_orders" android:icon="@drawable/ic_vinmark_orders" android:title="Đơn hàng" />
+<item android:id="@id/navigation_vinmark_cart" android:icon="@drawable/ic_vinmark_cart" android:title="Giỏ hàng" />
+<item android:id="@id/navigation_vinmark_account" android:icon="@drawable/ic_vinmark_account" android:title="Tài khoản" />
+</menu>
+
+

@@ -1,0 +1,20 @@
+<resources>
+    <dimen name="vinmark_home_gutter">16dp</dimen>
+    <dimen name="vinmark_home_banner">96dp</dimen>
+    <dimen name="vinmark_home_card_radius">12dp</dimen>
+    <string name="vinmark_home_brand">Vinmark</string>
+    <string name="vinmark_home_address">Địa chỉ giao hàng</string>
+    <string name="vinmark_home_choose_address">Chọn địa chỉ giao hàng</string>
+    <string name="vinmark_home_delivery_label">Giao hàng đến</string>
+    <string name="vinmark_home_delivery_to">Giao hàng đến %1$s</string>
+    <string name="vinmark_home_search">Tìm sản phẩm trên Vinmark</string>
+    <string name="vinmark_home_open_categories">Mở danh mục</string>
+    <string name="vinmark_home_categories">Danh mục</string>
+    <string name="vinmark_home_view_all">Xem tất cả ›</string>
+    <string name="vinmark_home_all_products">Tất cả sản phẩm ›</string>
+    <string name="vinmark_home_featured">Nổi bật</string>
+    <string name="vinmark_home_newest">Mới nhất</string>
+    <string name="vinmark_home_retry">Thử lại</string>
+    <string name="vinmark_home_no_categories">Chưa có danh mục.</string>
+    <string name="vinmark_home_add_product">Thêm %1$s vào giỏ</string>
+</resources>

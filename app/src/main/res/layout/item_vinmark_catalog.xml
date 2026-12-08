@@ -1,0 +1,54 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_margin="4dp" android:padding="6dp" android:background="@drawable/bg_vinmark_card">
+
+    <ImageView android:id="@+id/catalogPhoto" android:layout_width="0dp" android:layout_height="0dp"
+        android:padding="6dp" android:scaleType="fitCenter"
+        app:layout_constraintDimensionRatio="1:1" app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageButton android:id="@+id/catalogHeart" android:layout_width="48dp" android:layout_height="48dp"
+        android:padding="10dp" android:scaleType="fitCenter" android:background="@drawable/bg_home_white"
+        android:contentDescription="Yêu thích" android:src="@drawable/ic_vinmark_heart"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView android:id="@+id/catalogDiscount" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_margin="4dp"
+        android:paddingHorizontal="6dp" android:paddingVertical="3dp"
+        android:background="@drawable/bg_discount_badge" android:textColor="@android:color/white"
+        android:textSize="12sp" android:textStyle="bold" android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView android:id="@+id/catalogName" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:minLines="2" android:maxLines="2" android:ellipsize="end" android:paddingHorizontal="6dp"
+        android:textColor="@color/vinmark_ink" android:textSize="13sp" android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/catalogPhoto"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView android:id="@+id/catalogOffer" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:textSize="11sp" android:textStyle="bold" android:textColor="@color/vinmark_green_dark"
+        android:paddingHorizontal="6dp" android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/catalogName"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView android:id="@+id/catalogOldPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:textSize="12sp" android:textColor="@color/vinmark_muted"
+        android:paddingHorizontal="6dp" android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/catalogOffer"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView android:id="@+id/catalogPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:minLines="1" android:maxLines="2" android:ellipsize="end" android:paddingHorizontal="6dp"
+        android:layout_marginTop="4dp" android:textColor="@color/vinmark_green_dark"
+        android:textSize="13sp" android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/catalogOldPrice"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView android:id="@+id/catalogBuy" android:layout_width="0dp" android:layout_height="48dp"
+        android:layout_marginHorizontal="4dp" android:layout_marginBottom="4dp" android:layout_marginTop="6dp" android:gravity="center" android:background="@drawable/bg_vinmark_buy"
+        android:text="Thêm" android:textColor="@color/vinmark_green_dark"
+        android:textSize="14sp" android:textStyle="bold" android:focusable="true"
+        app:layout_constraintTop_toBottomOf="@id/catalogPrice" app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

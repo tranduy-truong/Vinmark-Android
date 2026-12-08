@@ -1,0 +1,12 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40476900">
+    <item>
+        <selector>
+            <item android:state_enabled="false">
+                <shape><solid android:color="@color/vinmark_page" /><corners android:radius="10dp" /></shape>
+            </item>
+            <item>
+                <shape><solid android:color="@color/vinmark_tint" /><corners android:radius="10dp" /></shape>
+            </item>
+        </selector>
+    </item>
+</ripple>
